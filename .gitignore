@@ -1,0 +1,16 @@
+# Python
+*.pyc
+__pycache__/
+venv/
+.env
+
+# VS Code
+.vscode/
+
+# Output data / logs
+output/
+reports/
+
+# OS files
+.DS_Store
+Thumbs.db
